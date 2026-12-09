@@ -1,0 +1,7 @@
+version: v1-base
+description: Initial HTML generation prompt, base project
+
+components:
+  base: base.txt
+  markers: markers.txt
+  style: style.txt

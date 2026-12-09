@@ -1,0 +1,7 @@
+version: v2-yaml-experiment
+description: YAML experiment prompt
+
+components:
+  base: base.txt
+  markers: markers.txt
+  style: style.txt

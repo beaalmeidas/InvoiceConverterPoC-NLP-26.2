@@ -1,0 +1,4 @@
+Return only a complete HTML document with closed tags, no Markdown.
+Preserve all recognized text exactly and in order; never correct, omit or invent content.
+Keep labels with values and the relative layout of fields and sections.
+Preserve every table, row, td/th, rowspan and colspan; do not merge unrelated cells.

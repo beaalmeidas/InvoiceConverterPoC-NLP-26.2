@@ -1,0 +1,27 @@
+<style>
+@page { size: A4 landscape; margin: 10mm; }
+* { box-sizing: border-box; }
+html { background: #eef1f5; }
+body { margin: 24px auto; max-width: 1440px; padding: 24px;
+       background: #fff; color: #202936; font: 14px/1.5 Arial, sans-serif;
+       box-shadow: 0 4px 24px #18263914; }
+.invoice-block + .invoice-block { margin-top: 20px; }
+.table-scroll { overflow-x: auto; max-width: 100%; }
+table { width: 100%; border-collapse: collapse; table-layout: auto; text-align: left; }
+td, th { border: 1px solid #c4ccd5; padding: 8px 10px; vertical-align: top;
+         overflow-wrap: break-word; min-width: 48px; }
+th { background: #e8edf3; font-weight: 700; }
+tr:nth-child(even) > td { background: #f7f9fc; }
+td.numeric, th.numeric { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+tr { break-inside: avoid; }
+p { margin: 0 0 12px; white-space: pre-wrap; }
+img { max-width: 100%; height: auto; }
+@media (max-width: 600px) { body { margin: 0; padding: 12px; } }
+@media print {
+  html, body { background: #fff; }
+  body { margin: 0; padding: 0; max-width: none; font-size: 8pt; box-shadow: none; }
+  .table-scroll { overflow: visible; }
+  td, th { padding: 3px; min-width: 0; }
+  td.numeric, th.numeric { white-space: normal; }
+}
+</style>
